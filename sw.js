@@ -1,6 +1,6 @@
 // JaoSaGe offline: a página e as fotos dos exercícios ficam guardadas no celular. A página abre na hora
 // (cópia guardada) e a versão nova, quando houver internet, chega na abertura seguinte.
-const VERSION = '4c5948b805d8';
+const VERSION = '82db8d181e40';
 const SHELL_CACHE = `jaosage-shell-${VERSION}`;
 const ASSETS = 'jaosage-assets-v1'; // fotos, fontes e a biblioteca do mapa (mudam pouco)
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './fundo-8f77282e.jpg'];
